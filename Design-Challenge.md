@@ -2,7 +2,6 @@
 
 Atlas 40 - 45 is een digitaal platform dat in opdracht van het 4 Mei Comité Oosterparkbuurt wordt gerealiseerd
 
-## Design challenge
 Ontwerp en ontwikkel het digitale platform Atlas 40 - 45 voor het 4 Mei Comité Oosterparkbuurt
 
 ## Resources
