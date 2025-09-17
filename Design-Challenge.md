@@ -4,7 +4,7 @@
 Het comité is voortgekomen uit het buurtcomité Namen en Nummers Kastanjeplein, een project van beeldend kunstenaar Ida van der Lee dat van
 2012 tot 2021 elk jaar op 4 mei op het Kastanjeplein uitgevoerd werd en in 2021 isafgerond. Dit project vormde de inspiratie voor de gedenkposters en heeft een vervolg gekregen met [Namenennummers.nl.](https://www.namenennummers.nl/). Dit is een digitaal herdenkingsplatform waarop alle 104.000 Nederlands slachtoffers van de Holocaust zijn te vinden en te herdenken.
 
-​## Wat betekent herdenken in 2025?
+​##Wat betekent herdenken in 2025?
 
 Het herdenken van de Joodse bewoners die tijdens de Tweede Wereldoorlog uit de Oosterparkbuurt zijn gedeporteerd en vermoord is voor ons rechtstreeks verbonden met voor elkaar opkomen en elkaar respecteren.
 
