@@ -7,7 +7,7 @@ Ontwerp en ontwikkel het digitale platform Atlas 40 - 45 voor het 4 Mei Comité 
 ## Resources
 
 [Backlog](https://github.com/orgs/fdnd-agency/projects/3)  
-[Figma Design]()
+[Figma Design](https://www.figma.com/design/bHh40tuxL1RjtEcWVJpZjF/Atlas-40-45?node-id=0-1&p=f)
 
 **Directus API**  
 * https://fdnd-agency.directus.app/items/atlas_person  
